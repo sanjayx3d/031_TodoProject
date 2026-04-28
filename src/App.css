@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Heading */
+h1 {
+  color: #333;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Todo item */
+li {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Text */
+li span {
+  font-size: 16px;
+}
+
+/* Date */
+li small {
+  color: gray;
+}
